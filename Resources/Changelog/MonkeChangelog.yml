@@ -412,5 +412,19 @@
   id: 45
   time: '2026-12-14T16:26:32Z'
   url: https://github.com/Monkestation/Monkestation14/pull/60
+- author: CliveOcelot, Blumbee, PhosphateWithManyOs, BramvanZijp
+  changes:
+  - message: BSOs webbings got a fresh lick of paint.
+    type: Tweak
+  - message: BSO IPC repair kit now comes with actual eye protection.
+    type: Tweak
+  - message: Chunky shoes for the BSO.
+    type: Add
+  - message: The blueshield officer's headset now comes with a custom encryption key,
+      gaining the security channel.
+    type: Add
+  id: 46
+  time: '2026-12-14T20:09:40Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/50
 Name: Monkelog
 Order: -2
