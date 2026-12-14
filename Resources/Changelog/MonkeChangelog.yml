@@ -433,5 +433,18 @@
   id: 47
   time: '2026-12-14T20:11:22Z'
   url: https://github.com/Monkestation/Monkestation14/pull/55
+- author: Natch, Alkheemist, Blumbee
+  changes:
+  - message: Added crewlets, little copies of a crew member that follow them around,
+      copy their habits and remember who treats them well.
+    type: Add
+  - message: Grinding a flesh anomaly core gives Parthenol, 10u of it makes a crewlet
+      grow out of someone. They also appear as a rare event.
+    type: Add
+  - message: Multiple fixes and tweaks to crewlets.
+    type: Fix
+  id: 48
+  time: '2026-12-14T20:36:58Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/57
 Name: Monkelog
 Order: -2
