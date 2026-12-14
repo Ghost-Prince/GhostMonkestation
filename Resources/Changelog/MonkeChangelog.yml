@@ -306,5 +306,19 @@
   id: 34
   time: '2026-12-14T15:24:35Z'
   url: https://github.com/Monkestation/Monkestation14/pull/65
+- author: raincall, CliveOcelot
+  changes:
+  - message: Shiva is now a ghostrole
+    type: Tweak
+  - message: Smile is now a bit more tanky.
+    type: Tweak
+  - message: Smile injects super tiny amounts of omnizine now, instead of harming.
+      Smile slime!
+    type: Tweak
+  - message: Smile the slime's hit sound is now a little pop instead of a punch.
+    type: Tweak
+  id: 35
+  time: '2026-12-14T15:26:08Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/37
 Name: Monkelog
 Order: -2
