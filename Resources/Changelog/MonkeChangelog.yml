@@ -320,5 +320,23 @@
   id: 35
   time: '2026-12-14T15:26:08Z'
   url: https://github.com/Monkestation/Monkestation14/pull/37
+- author: Cygnye, Blumbee
+  changes:
+  - message: Added Weapon Selectors for Captain and nearly all of Security.
+    type: Add
+  - message: HoS CQC belt!
+    type: Add
+  - message: HoS relic blade!
+    type: Add
+  - message: Hos gets the X-Series guns back.
+    type: Tweak
+  - message: Terminus can be selected roundstart.
+    type: Add
+  - message: Brigmedics can now utilize a less lethal approach with the DisablerSMG
+      roundstart.
+    type: Add
+  id: 36
+  time: '2026-12-14T15:27:49Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/44
 Name: Monkelog
 Order: -2
