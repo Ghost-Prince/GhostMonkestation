@@ -299,5 +299,12 @@
   id: 33
   time: '2026-11-21T00:39:27Z'
   url: https://github.com/Monkestation/Monkestation14/pull/2
+- author: adamsong
+  changes:
+  - message: Added new features from upstream, check their changelog.
+    type: Add
+  id: 34
+  time: '2026-12-14T15:24:35Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/65
 Name: Monkelog
 Order: -2
