@@ -369,5 +369,12 @@
   id: 40
   time: '2026-12-14T15:36:34Z'
   url: https://github.com/Monkestation/Monkestation14/pull/49
+- author: Anui-ElXx
+  changes:
+  - message: You can now wear most shields in your suitstorage slot!
+    type: Tweak
+  id: 41
+  time: '2026-12-14T15:41:55Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/53
 Name: Monkelog
 Order: -2
