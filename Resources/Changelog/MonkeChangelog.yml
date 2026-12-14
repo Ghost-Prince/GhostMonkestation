@@ -338,5 +338,12 @@
   id: 36
   time: '2026-12-14T15:27:49Z'
   url: https://github.com/Monkestation/Monkestation14/pull/44
+- author: feistyfedora
+  changes:
+  - message: Ensured APCs have the correct state on round start.
+    type: Fix
+  id: 37
+  time: '2026-12-14T15:29:04Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/45
 Name: Monkelog
 Order: -2
