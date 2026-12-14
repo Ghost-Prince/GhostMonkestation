@@ -345,5 +345,15 @@
   id: 37
   time: '2026-12-14T15:29:04Z'
   url: https://github.com/Monkestation/Monkestation14/pull/45
+- author: DuskTheSnep
+  changes:
+  - message: Updated the sprites of Surgical Caps, and the icons of Medical Scrubs
+      and Medical Labcoats.
+    type: Tweak
+  - message: The basic Labcoat now matches with the rest of its variants.
+    type: Tweak
+  id: 38
+  time: '2026-12-14T15:32:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/46
 Name: Monkelog
 Order: -2
