@@ -355,5 +355,12 @@
   id: 38
   time: '2026-12-14T15:32:32Z'
   url: https://github.com/Monkestation/Monkestation14/pull/46
+- author: Blumbee
+  changes:
+  - message: Added a header to the guidebook to enable easier usage.
+    type: Tweak
+  id: 39
+  time: '2026-12-14T15:34:30Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/48
 Name: Monkelog
 Order: -2
