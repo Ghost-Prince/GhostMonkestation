@@ -376,5 +376,12 @@
   id: 41
   time: '2026-12-14T15:41:55Z'
   url: https://github.com/Monkestation/Monkestation14/pull/53
+- author: Anui-ElXx
+  changes:
+  - message: Radial menu added to Janitorial Trolleys
+    type: Add
+  id: 42
+  time: '2026-12-14T16:19:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/56
 Name: Monkelog
 Order: -2
