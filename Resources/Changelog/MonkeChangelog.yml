@@ -405,5 +405,12 @@
   id: 44
   time: '2026-12-14T16:25:10Z'
   url: https://github.com/Monkestation/Monkestation14/pull/59
+- author: Jerulean
+  changes:
+  - message: Added the Mail Goblin.
+    type: Add
+  id: 45
+  time: '2026-12-14T16:26:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/60
 Name: Monkelog
 Order: -2
