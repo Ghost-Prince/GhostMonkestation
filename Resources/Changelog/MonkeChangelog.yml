@@ -390,5 +390,20 @@
   id: 43
   time: '2026-12-14T16:23:16Z'
   url: https://github.com/Monkestation/Monkestation14/pull/58
+- author: DuskTheSnep
+  changes:
+  - message: Resprited nearly every Plasmaman Envirosuit available! Cover that scandalous,
+      bony body of yours in Style!
+    type: Tweak
+  - message: Resprited the Enviroglove icons to differentiate them from regular gloves.
+    type: Tweak
+  - message: 'Added new Plasmaman Envirosuits: Purple RD, Senior Physician, Senior
+      Engineer.'
+    type: Add
+  - message: 'Added new Plasmaman Envirogloves: Captain, RD, Quartermaster, Latex.'
+    type: Add
+  id: 44
+  time: '2026-12-14T16:25:10Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/59
 Name: Monkelog
 Order: -2
