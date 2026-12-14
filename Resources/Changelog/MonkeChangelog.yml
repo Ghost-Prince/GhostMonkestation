@@ -383,5 +383,12 @@
   id: 42
   time: '2026-12-14T16:19:01Z'
   url: https://github.com/Monkestation/Monkestation14/pull/56
+- author: Alkheemist
+  changes:
+  - message: Radio chimes additionally sound by checking your ID. IPCs rejoice.
+    type: Tweak
+  id: 43
+  time: '2026-12-14T16:23:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/58
 Name: Monkelog
 Order: -2
